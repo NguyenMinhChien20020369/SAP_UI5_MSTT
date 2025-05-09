@@ -40,7 +40,7 @@
         </f:title>
         <f:header>
             <f:DynamicPageHeader>
-                <!-- <f:content>
+                <f:content>
                     <fb:FilterBar
                         id="filterbar"
                         persistencyKey="myPersKey"
@@ -164,9 +164,9 @@
                             </fb:FilterGroupItem>
                         </fb:filterGroupItems>
                     </fb:FilterBar>
-                </f:content> -->
+                </f:content>
 
-                <sfm:SmartFilterBar
+                <!-- <sfm:SmartFilterBar
                     id="filterbar"
                     entitySet="PRListSet"
                     useToolbar="true"
@@ -219,11 +219,11 @@
                     <sfm:layoutData>
                         <FlexItemData shrinkFactor="0" />
                     </sfm:layoutData>
-                </sfm:SmartFilterBar>
+                </sfm:SmartFilterBar> -->
             </f:DynamicPageHeader>
         </f:header>
         <f:content>
-            <!-- <Table
+            <Table
                 id="table"
                 inset="false"
                 items="{
@@ -288,8 +288,8 @@
                         </cells>
                     </ColumnListItem>
                 </items>
-            </Table> -->
-            <smartTable:SmartTable
+            </Table>
+            <!-- <smartTable:SmartTable
                 id="smartTable"
                 entitySet="PRListSet"
                 smartFilterId="filterbar"
@@ -304,7 +304,7 @@
                         baseSize="0%"
                     />
                 </smartTable:layoutData>
-            </smartTable:SmartTable>
+            </smartTable:SmartTable> -->
         </f:content>
     </f:DynamicPage>
 </mvc:View>
