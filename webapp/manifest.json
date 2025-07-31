@@ -78,6 +78,11 @@
                 {
                     "uri": "css/style.css"
                 }
+            ],
+            "puppeteer": [
+                {
+                    "uri": "resources/puppeteer.js"
+                }
             ]
         },
         "routing": {

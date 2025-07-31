@@ -6,8 +6,18 @@
         "skipLibCheck": true,
         "allowJs": true,
         "strict": true,
+        "noImplicitAny": true,
         "strictNullChecks": false,
+        "strictFunctionTypes": true,
+        "strictBindCallApply": true,
+        "noImplicitThis": true,
         "strictPropertyInitialization": false,
+        "alwaysStrict": true,
+        "noUnusedParameters": true,
+        "noImplicitReturns": true,
+        "noFallthroughCasesInSwitch": true,
+        "esModuleInterop": true,
+        "forceConsistentCasingInFileNames": true,
         "rootDir": "webapp",
         "baseUrl": "./",
         "paths": {
@@ -18,7 +28,8 @@
         "typeRoots": [
             "./webapp/types",
             "./node_modules/@types",
-            "./node_modules/@sapui5"
+            "./node_modules/@sapui5",
+            "./node_modules/@puppeteer"
         ]
     },
     "include": [

@@ -17,7 +17,7 @@
         </landmarkInfo>
         <content>
             <mvc:XMLView viewName="ui5.mstt.view.FilterBarPRPanel" />
-            <Text text="hello" />
+            <!-- <Text text="hello" /> -->
         </content>
     </Page>
 </mvc:View>

@@ -12,7 +12,7 @@
     displayBlock="true"
 >
     <f:DynamicPage
-        headerExpanded="{/headerExpanded}"
+        headerExpanded="true"
         id="dynamicPage"
         fitContent="true"
     >
@@ -51,113 +51,113 @@
                     >
                         <fb:filterGroupItems>
                             <fb:FilterGroupItem
-                                name="PRId"
+                                name="Banfn"
                                 label="Mã PR"
                                 groupName="Group1"
                                 visibleInFilterBar="true"
                             >
                                 <fb:control>
-                                    <MultiComboBox
-                                        name="Name"
+                                    <Input
+                                        name="Banfn"
+                                        liveChange=".onSelectionChange"
+                                    />
+                                    <!-- <MultiComboBox
+                                        name="Banfn"
                                         selectionChange=".onSelectionChange"
                                         items="{
-												path: '',
+												path: '/PRListSet',
 												templateShareable: true
 											}"
                                     >
                                         <core:Item
-                                            key="{key}"
-                                            text="{name}"
+                                            key="{Banfn}"
+                                            text="{Banfn}"
                                         />
-                                    </MultiComboBox>
+                                    </MultiComboBox> -->
                                 </fb:control>
                             </fb:FilterGroupItem>
                             <fb:FilterGroupItem
-                                name="MaGMS"
+                                name="Magms"
                                 label="Mã gói mua sắm"
                                 groupName="Group1"
                                 visibleInFilterBar="true"
                             >
                                 <fb:control>
-                                    <MultiComboBox
-                                        name="Category"
+                                    <Input
+                                        name="Magms"
+                                        liveChange=".onSelectionChange"
+                                    />
+                                    <!-- <MultiComboBox
+                                        name="Magms"
                                         selectionChange=".onSelectionChange"
                                         items="{
-												path: '',
+												path: '/PRListSet',
 												templateShareable: true
 											}"
                                     >
                                         <core:Item
-                                            key="{key}"
-                                            text="{name}"
+                                            key="{Magms}"
+                                            text="{Magms}"
                                         />
-                                    </MultiComboBox>
+                                    </MultiComboBox> -->
                                 </fb:control>
                             </fb:FilterGroupItem>
                             <fb:FilterGroupItem
-                                name="SupplierName"
+                                name="Erdat"
                                 label="Chọn khoảng thời gian"
                                 groupName="Group1"
                                 visibleInFilterBar="true"
                             >
                                 <fb:control>
-                                    <MultiComboBox
-                                        name="SupplierName"
-                                        selectionChange=".onSelectionChange"
-                                        items="{
-												path: '',
-												templateShareable: true
-											}"
-                                    >
-                                        <core:Item
-                                            key="{key}"
-                                            text="{name}"
-                                        />
-                                    </MultiComboBox>
+                                    <DateRangeSelection
+                                        displayFormat="MMM dd, yyyy"
+                                        valueFormat="yyyyMMdd"
+                                        change=".onDateRangeChange"
+                                    />
                                 </fb:control>
                             </fb:FilterGroupItem>
 
                             <fb:FilterGroupItem
-                                name="SupplierName1"
+                                name="Ekgrp"
                                 label="Purchasing Group"
                                 groupName="Group1"
                                 visibleInFilterBar="true"
                             >
                                 <fb:control>
-                                    <MultiComboBox
-                                        name="SupplierName"
+                                    <ComboBox
+                                        name="Ekgrp"
                                         selectionChange=".onSelectionChange"
                                         items="{
-												path: '',
+												path: '/PRListSet',
 												templateShareable: true
 											}"
                                     >
                                         <core:Item
-                                            key="{key}"
-                                            text="{name}"
+                                            key="{Ekgrp}"
+                                            text="{Ekgrp}"
                                         />
-                                    </MultiComboBox>
+                                    </ComboBox>
                                 </fb:control>
                             </fb:FilterGroupItem>
 
                             <fb:FilterGroupItem
-                                name="SupplierName2"
+                                name="Meins"
                                 label="Sales Order Status"
                                 groupName="Group1"
                                 visibleInFilterBar="true"
                             >
                                 <fb:control>
                                     <MultiComboBox
-                                        name="SupplierName"
+                                        name="Meins"
                                         selectionChange=".onSelectionChange"
                                         items="{
-												path: '',
+												path: '/PRListSet',
 												templateShareable: true
 											}"
                                     >
                                         <core:Item
-                                            key="{key}"
-                                            text="{name}"
+                                            key="{Meins}"
+                                            text="{Meins}"
                                         />
                                     </MultiComboBox>
                                 </fb:control>
