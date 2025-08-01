@@ -1,0 +1,115 @@
+{
+	"_version": "1.12.0",
+
+	"sap.app": {
+		"id": "ui5.mstt",
+		"type": "application",
+		"i18n": "i18n/i18n.properties",
+		"title": "{{appTitle}}",
+		"description": "{{appDescription}}",
+		"applicationVersion": {
+			"version": "${version}"
+		},
+		"sourceTemplate": {
+			"id": "generator-ui5-ts-app",
+			"version": "1.1.0"
+		},
+		"dataSources": {
+			"clothing" : {
+				"uri": "model/clothing.json",
+				"type": "JSON"
+			}
+		}
+	},
+
+	"sap.ui": {
+		"technology": "UI5",
+		"icons": {},
+		"deviceTypes": {
+			"desktop": true,
+			"tablet": true,
+			"phone": true
+		}
+	},
+
+	"sap.ui5": {
+		"config": {
+			"sample": {
+				"files": [
+					"delegates/JSONTreeTableDelegate.ts",
+					"view/FilterBarPRPanel.view.xml",
+					"model/metadata/JSONPropertyInfo.ts",
+					"../delegates/JSONTableDelegate.ts",
+					"../delegates/JSONTableFilterDelegate.ts",
+					"model/clothing.json",
+					"manifest.json"
+				]
+			}
+		},
+		"flexEnabled": false,
+		"rootView": {
+			"viewName": "ui5.mstt.view.App",
+			"type": "XML",
+			"id": "app"
+		},
+
+		"dependencies": {
+			"minUI5Version": "1.138.1",
+			"libs": {
+				"sap.f": {},
+				"sap.m": {},
+				"sap.ui.core": {},
+				"sap.ui.fl": {},
+				"sap.ui.mdc": {},
+				"sap.ui.table": {},
+				"sap.ui.codeeditor": {}
+			}
+		},
+
+		"handleValidation": true,
+
+		"contentDensities": {
+			"compact": true,
+			"cozy": true
+		},
+
+		"models": {
+			"i18n": {
+				"type": "sap.ui.model.resource.ResourceModel",
+				"settings": {
+					"bundleName": "ui5.mstt.i18n.i18n",
+					"supportedLocales": ["en", "de"],
+					"fallbackLocale": "en",
+					"async": true
+				}
+			},
+			"clothing": {
+				"type": "sap.ui.model.json.JSONModel",
+				"dataSource": "clothing"
+			}
+		},
+
+		"routing": {
+			"config": {
+				"routerClass": "sap.m.routing.Router",
+				"viewType": "XML",
+				"viewPath": "ui5.mstt.view",
+				"controlId": "app",
+				"controlAggregation": "pages"
+			},
+			"routes": [
+				{
+					"pattern": "",
+					"name": "main",
+					"target": "main"
+				}
+			],
+			"targets": {
+				"main": {
+					"viewId": "main",
+					"viewName": "Main"
+				}
+			}
+		}
+	}
+}
